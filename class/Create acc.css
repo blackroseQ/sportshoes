@@ -115,3 +115,21 @@ body {
     background-color: gray;
     transition: 0.3s ease;
 }
+
+.form-message {
+    margin-top: 16px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.form-message.error {
+    background: rgba(255, 80, 80, 0.2);
+    border: 1px solid rgba(255, 120, 120, 0.5);
+}
+
+.form-message.success {
+    background: rgba(80, 200, 120, 0.2);
+    border: 1px solid rgba(120, 220, 160, 0.5);
+}

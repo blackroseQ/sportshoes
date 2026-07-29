@@ -13,22 +13,22 @@
 
 <body>
     <div class="wrapper">
-        <form action="Login.htm">
+        <form id="register-form">
             <h2>Create Account</h2>
             <div class="input-box">
-                <input type="text" placeholder="Full Name" required>
+                <input type="text" name="fullName" placeholder="Full Name" required>
                 <i class="fa-solid fa-user"></i>
             </div>
             <div class="input-box">
-                <input type="email" placeholder="Email" required>
+                <input type="email" name="email" placeholder="Email" required>
                 <i class="fa-solid fa-envelope"></i>
             </div>
             <div class="input-box">
-                <input type="password" placeholder="Password" required>
+                <input type="password" name="password" placeholder="Password" required>
                 <i class="fa-solid fa-lock"></i>
             </div>
             <div class="input-box">
-                <input type="password" placeholder="Confirm Password" required>
+                <input type="password" name="confirmPassword" placeholder="Confirm Password" required>
                 <i class="fa-solid fa-lock"></i>
             </div>
             <button type="submit" class="btn1">Sign Up</button>
@@ -37,6 +37,9 @@
             </div>
         </form>
     </div>
+
+    <script src="products.js"></script>
+    <script src="auth.js"></script>
 </body>
 
 </html>
