@@ -1,0 +1,45 @@
+/* Remove default browser margins so the background touches the edges */
+body, html {
+    margin: 0;
+    padding: 0;
+}
+
+/* The Container */
+.hero-section {
+    /* Set your background image */
+    background-image: url('img3.jpg');
+    
+    /* Make sure the background covers the whole container without stretching */
+    background-size: contain;
+    
+    /* Keep the most important part of the background centered */
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    /* Make the section take up the full height of the screen */
+    height: 100vh;
+    width: 100%;
+    
+    /* Use Flexbox to easily center the shoe inside the section */
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: center;     /* Centers vertically */
+}
+
+/* The Shoe Image */
+.shoe-image {
+    /* Control the size so it doesn't get too big on large screens */
+    max-width: 500px;
+    width: 80%; /* Makes it responsive on smaller mobile screens */
+    
+    /* Optional: Add a subtle shadow to make the shoe pop off the background */
+    filter: drop-shadow(0px 15px 20px rgba(0, 0, 0, 0.4));
+    
+    /* Optional: Add a smooth floating animation */
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Optional: Make the shoe lift up slightly when you hover over it */
+.shoe-image:hover {
+    transform: translateY(-10px);
+}

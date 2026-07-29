@@ -1,0 +1,210 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f7f7f7;
+}
+
+/* NAVBAR */
+
+header{
+    height:90px;
+    background:white;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 70px;
+}
+
+.logo img{
+    width:70px;
+}
+
+nav{
+    display:flex;
+    gap:40px;
+}
+
+nav a,
+.right-menu a{
+    text-decoration:none;
+    color:black;
+    font-size:14px;
+    font-weight:600;
+}
+
+.right-menu{
+    display:flex;
+    gap:40px;
+}
+
+/* HERO */
+
+.hero{
+
+    height:calc(100vh - 90px);
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:70px;
+
+    background:url(images/bg.jpg);
+    background-size:cover;
+    background-position:center;
+
+    position:relative;
+}
+
+/* LEFT */
+
+.left{
+    width:40%;
+}
+
+.left small{
+    color:gray;
+}
+
+.left h1{
+
+    font-size:60px;
+    margin:20px 0;
+}
+
+.left p{
+
+    color:#555;
+    line-height:28px;
+    margin-bottom:40px;
+}
+
+button{
+
+    padding:18px 35px;
+
+    background:black;
+    color:white;
+
+    border:none;
+    cursor:pointer;
+    font-size:16px;
+}
+
+/* RIGHT */
+
+.right{
+
+    width:60%;
+    position:relative;
+}
+
+/* AIR */
+
+.air{
+
+    position:absolute;
+    top:40px;
+    left:150px;
+
+    font-size:120px;
+
+    color:#f9b000;
+
+    font-weight:bold;
+}
+
+/* JORDAN */
+
+.jordan{
+
+    position:absolute;
+    top:180px;
+    left:80px;
+
+    font-size:120px;
+
+    color:black;
+
+    font-weight:bold;
+}
+
+/* 6 RINGS */
+
+.rings{
+
+    position:absolute;
+    top:340px;
+    right:80px;
+
+    color:#f9b000;
+
+    font-size:60px;
+}
+
+/* SHOE */
+
+.shoe{
+
+    width:650px;
+
+    position:absolute;
+    top:20px;
+    right:40px;
+
+    z-index:10;
+}
+
+.yellow-bar{
+
+    position:absolute;
+
+    width:300px;
+    height:900px;
+
+    background:#f9b000;
+
+    transform:rotate(45deg);
+
+    right:250px;
+    top:120px;
+
+    z-index:0;
+}
+
+@media(max-width:900px){
+
+.hero{
+
+    flex-direction:column;
+    text-align:center;
+}
+
+.left,
+.right{
+
+    width:100%;
+}
+
+.shoe{
+
+    width:350px;
+    position:relative;
+    right:0;
+    top:0;
+}
+
+.air,
+.jordan,
+.rings{
+
+    position:relative;
+}
+}
